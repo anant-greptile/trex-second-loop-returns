@@ -102,7 +102,7 @@ async function act({ action, state, fixtures, fields }) {
   if (!['Arrived damaged', 'Changed my mind', 'Wrong item'].includes(reason)) throw new Problem('Choose a return reason.');
   if (!Object.hasOwn(methods, method)) throw new Problem('Choose a return method.');
   const id = 'RT-' + state.nextId++;
-  const label = await labelRequest('/labels', { id, method });
+  const label = await labelRequest('/labels', { id, method: 'dropoff' });
   state.returns.unshift({ id, orderId: order.id, itemId: item.id, itemName: item.name, quantity, reason, method, label });
   return '/returns/' + id;
 }
