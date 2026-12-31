@@ -1,0 +1,5 @@
+:root { --accent: #a13d2f; --wash: #f7e1d8; --highlight: #f2bf9d; --paper: #fff8f3; --panel: #fffdf9; --line: #e8d4c9; }
+.hero::after { background: repeating-radial-gradient(circle, transparent 0 24px, #e49678 27px 29px, transparent 31px 38px); }
+.mark { border-radius: 50% 50% 45% 45%; font-size: 1.15rem; }
+.shipping-label { width: min(100%, 430px); border: 2px dashed var(--line); }
+.barcode { height: 37px; margin-top: 18px; background: repeating-linear-gradient(90deg, #2e2523 0 3px, transparent 3px 6px, #2e2523 6px 7px, transparent 7px 11px, #2e2523 11px 15px, transparent 15px 19px); }
