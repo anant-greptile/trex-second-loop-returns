@@ -111,6 +111,6 @@ export const app = {
   slug: 'second-loop-returns', name: 'Second Loop Returns', mark: '↻', port: 3103, fixtureVersion: 1,
   setupHelp: 'Run npm run setup from the repository root.',
   nav: [['/', 'Return center'], ['/orders', 'Orders'], ['/returns', 'My returns']],
-  checkStartup: () => labelRequest('/healthz'),
+  checkStartup: () => labelRequest('/readyz'),
   seed, view, act,
 };
