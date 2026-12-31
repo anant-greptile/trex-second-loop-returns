@@ -72,7 +72,8 @@ function view({ path, state, fixtures, fields }) {
 
   if (path === '/returns') return { title: 'My returns', html: heading('My returns', 'Find the status and label for each return.', link('/orders', 'Find an order')) +
     (state.returns.length ? `<div class="stack">${state.returns.map(entry => `<article class="panel row"><div><h2>${entry.id} · ${esc(entry.itemName)}</h2>
-    <p>${esc(methods[entry.method])} · ${esc(entry.label.tracking)}</p></div>${link('/returns/' + entry.id, 'Open ' + entry.id)}</article>`).join('')}</div>` : '<p class="empty">No returns yet.</p>') };
+    <p>${esc(methods[entry.method])} · ${esc(entry.label.tracking)}</p>
+    <p class="meta">Qty ${entry.quantity} · ${esc(entry.reason)}</p></div>${link('/returns/' + entry.id, 'Open ' + entry.id)}</article>`).join('')}</div>` : '<p class="empty">No returns yet.</p>') };
 
   const entry = route === 'returns' && state.returns.find(record => record.id === orderId);
   if (!entry) return;
